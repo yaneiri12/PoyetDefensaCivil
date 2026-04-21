@@ -1,0 +1,7 @@
+{
+  "name": "DefensaCivilApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
